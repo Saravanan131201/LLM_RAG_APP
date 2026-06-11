@@ -1,0 +1,13 @@
+.venv/
+.env
+uploads/
+indexed_files.json
+
+__pycache__/
+*.pyc
+*.pyo
+
+.idea/
+
+.DS_Store
+Thumbs.db
